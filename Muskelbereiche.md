@@ -12,3 +12,5 @@ Unsere Einteilung der Muskelbereiche des menschlichen Körpers
 10.	Oberschenkel 
 11.	Unterschenkel
 
+[Muskelbereiche.docx](https://github.com/bxitscoders/E3FI1AT_23-24_FitnessApp_AaronOlivierMikiJustin/files/13645402/Muskelbereiche.docx)
+
