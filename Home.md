@@ -1,1 +1,1 @@
-Welcome to the E3FI1AT_23-24_FitnessApp_AaronOlivierMikiJustin wiki!
+Willkommen zur E3FI1AT_23-24_FitnessApp_AaronOlivierMikiJustin Wiki!
