@@ -22,7 +22,7 @@ Sportübung | Spalte1 | Spalte2 | Spalte3 | Spalte4 | Spalte5 | Spalte6 | Spalte
 -- | -- | -- | -- | -- | -- | -- | --
 ID | Name | Beschreibung | Kategorie | Schwierigkeitsgrad | Zeit | [Kalorienverbrauch] | Muskelbereich
 1 | Kniebeugen (mit/ ohne Springen | Von standposition in Sitzposition verlagern und wieder   zurück | Kraftausdauer | 1 | 30s |   | Beine
-2 | Liegestütze |   | Kraft | 2 | 20s |   | Arme
+2 | Liegestütze |   | Kraft | 2 | 20s |   | Oberkörper
 3 | Hampelmann |   | Ausdauer | 1 | 30s |   | Ganzer Körper
 4 | Sit ups |   | Kraft | 2 | 30s |   | Bauch
 5 | Burpees |   | Kraftausdauer | 3 | 20s |   | Ganzer Körper/ Arme + Beine
