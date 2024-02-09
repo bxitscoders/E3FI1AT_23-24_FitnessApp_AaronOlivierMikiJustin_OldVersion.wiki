@@ -15,4 +15,4 @@ Trainingseinheit?
 12. Für Benutzer werden anhand von eingegebenen, individuellen Trainingszielen 
 mögliche Trainingseinheit zusammengestellt
 13. Benutzer kann sich eine Trainingseinheit auswählen
-14. Benutzer kann Musik wähle
+14. Benutzer kann Musik wählen
