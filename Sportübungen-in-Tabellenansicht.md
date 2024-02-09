@@ -34,7 +34,7 @@ ID | Name | Beschreibung | Kategorie | Schwierigkeitsgrad | Zeit | [Kalorienverb
 11 | Pinkelnder Hund |   | Kraftausdauer | 2 | 20s |   | Bauch+Po
 12 | Bergsteiger |   | Kraftausdauer | 3 | 20s |   | Bauch   + Po + Oberschenkel + Unterschenkel
 13 | High Knees |   | Ausdauer | 2 | 30s |   | Beine + Po
-14 | Liegestütze zu   Planks |   | Kraftausdauer | 3 | 30s |   |  
+14 | Liegestütze zu   Planks |   | Kraftausdauer | 3 | 30s |   |  Oberkörper
 15 | Tuck Jumps |   | Kraftausdauer | 2 | 30s |   | Beine + Po
 
 
